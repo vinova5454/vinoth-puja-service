@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>வினோத் குருக்கள் பூஜை சர்விஸ் | Vinoth Gurukal Puja Service</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Tamil:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Sans+Tamil:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --saffron: #E8651A;
+    --deep-saffron: #C94E0A;
+    --gold: #D4A017;
+    --gold-light: #F0C040;
+    --cream: #FDF6EC;
+    --warm-white: #FFFDF8;
+    --brown: #5C2E00;
+    --text-dark: #2C1A00;
+    --text-mid: #6B4226;
+    --text-light: #9B7355;
+    --red-deep: #8B1A1A;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Noto Sans Tamil', sans-serif;
+    background: var(--warm-white);
+    color: var(--text-dark);
+    overflow-x: hidden;
+  }
+
+  /* ── DECORATIVE BORDER PATTERN ── */
+  .border-pattern {
+    height: 8px;
+    background: repeating-linear-gradient(
+      90deg,
+      var(--saffron) 0px, var(--saffron) 10px,
+      var(--gold) 10px, var(--gold) 20px,
+      var(--red-deep) 20px, var(--red-deep) 30px,
+      var(--gold) 30px, var(--gold) 40px
+    );
+  }
+
+  /* ── NAVBAR ── */
+  nav {
+    background: var(--brown);
+    padding: 14px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.3);
+  }
+
+  .nav-logo {
+    font-family: 'Noto Serif Tamil', serif;
+    font-size: 1.1rem;
+    color: var(--gold-light);
+    font-weight: 700;
+    letter-spacing: 0.5px;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+  }
+
+  .nav-links a {
+    color: #F5DEB3;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-family: 'Noto Sans Tamil', sans-serif;
+    transition: color 0.3s;
+    letter-spacing: 0.3px;
+  }
+
+  .nav-links a:hover { color: var(--gold-light); }
+
+  /* ── HERO ── */
+  .hero {
+    background: linear-gradient(160deg, #3D1A00 0%, #6B2E00 40%, #8B4513 100%);
+    min-height: 92vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    padding: 60px 20px;
+  }
+
+  /* Mandala background */
+  .hero::before {
+    content: '';
+    position: absolute;
+    width: 600px; height: 600px;
+    border-radius: 50%;
+    border: 1px solid rgba(212,160,23,0.15);
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow:
+      0 0 0 40px rgba(212,160,23,0.06),
+      0 0 0 80px rgba(212,160,23,0.04),
+      0 0 0 120px rgba(212,160,23,0.03),
+      0 0 0 200px rgba(212,160,23,0.02);
+  }
+
+  .hero-om {
+    font-size: 5rem;
+    color: var(--gold-light);
+    opacity: 0.9;
+    margin-bottom: 10px;
+    animation: glow 3s ease-in-out infinite;
+    text-shadow: 0 0 30px rgba(240,192,64,0.6);
+    position: relative;
+  }
+
+  @keyframes glow {
+    0%, 100% { text-shadow: 0 0 20px rgba(240,192,64,0.5); }
+    50% { text-shadow: 0 0 50px rgba(240,192,64,0.9), 0 0 80px rgba(232,101,26,0.4); }
+  }
+
+  .hero-divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+    position: relative;
+  }
+
+  .hero-divider span {
+    width: 80px; height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold));
+  }
+
+  .hero-divider span:last-child {
+    background: linear-gradient(90deg, var(--gold), transparent);
+  }
+
+  .hero-divider .dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: var(--gold);
+    width: auto; height: auto;
+    font-size: 1rem;
+    color: var(--gold);
+  }
+
+  .hero h1 {
+    font-family: 'Noto Serif Tamil', serif;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    color: var(--cream);
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 6px;
+    position: relative;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.4);
+    animation: fadeUp 1s ease both;
+  }
+
+  .hero h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1rem, 2.5vw, 1.5rem);
+    color: var(--gold-light);
+    font-weight: 400;
+    font-style: italic;
+    margin-bottom: 20px;
+    animation: fadeUp 1s 0.2s ease both;
+  }
+
+  .hero-sub {
+    font-size: 0.9rem;
+    color: #D4B896;
+    max-width: 500px;
+    line-height: 1.7;
+    margin-bottom: 36px;
+    position: relative;
+    animation: fadeUp 1s 0.4s ease both;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .hero-btns {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+    position: relative;
+    animation: fadeUp 1s 0.6s ease both;
+  }
+
+  .btn-primary {
+    background: linear-gradient(135deg, var(--saffron), var(--deep-saffron));
+    color: white;
+    padding: 14px 32px;
+    border: none;
+    border-radius: 4px;
+    font-family: 'Noto Sans Tamil', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s;
+    box-shadow: 0 4px 20px rgba(232,101,26,0.4);
+    letter-spacing: 0.5px;
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(232,101,26,0.6);
+  }
+
+  .btn-outline {
+    background: transparent;
+    color: var(--gold-light);
+    padding: 13px 32px;
+    border: 1.5px solid var(--gold);
+    border-radius: 4px;
+    font-family: 'Noto Sans Tamil', sans-serif;
+    font-size: 0.9rem;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s;
+  }
+
+  .btn-outline:hover {
+    background: rgba(212,160,23,0.1);
+    transform: translateY(-2px);
+  }
+
+  /* ── SECTION BASE ── */
+  section { padding: 70px 20px; }
+
+  .section-label {
+    font-size: 0.7rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--saffron);
+    font-weight: 600;
+    margin-bottom: 8px;
+    display: block;
+  }
+
+  .section-title {
+    font-family: 'Noto Serif Tamil', serif;
+    font-size: clamp(1.6rem, 3.5vw, 2.2rem);
+    color: var(--brown);
+    font-weight: 700;
+    margin-bottom: 6px;
+    line-height: 1.3;
+  }
+
+  .section-title-en {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    color: var(--text-light);
+    font-style: italic;
+    margin-bottom: 18px;
+  }
+
+  .title-bar {
+    width: 60px; height: 3px;
+    background: linear-gradient(90deg, var(--saffron), var(--gold));
+    margin-bottom: 30px;
+    border-radius: 2px;
+  }
+
+  .title-bar.center { margin: 0 auto 30px; }
+
+  /* ── ABOUT ── */
+  .about {
+    background: var(--cream);
+    position: relative;
+  }
+
+  .about::before {
+    content: '🕉';
+    position: absolute;
+    font-size: 180px;
+    right: 5%;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0.05;
+    pointer-events: none;
+  }
+
+  .about-inner {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+  }
+
+  .about-text p {
+    font-size: 0.95rem;
+    color: var(--text-mid);
+    line-height: 1.9;
+    margin-bottom: 14px;
+  }
+
+  .about-card {
+    background: white;
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 0 4px 30px rgba(92,46,0,0.08);
+    border-top: 4px solid var(--saffron);
+  }
+
+  .about-card-title {
+    font-family: 'Noto Serif Tamil', serif;
+    font-size: 1rem;
+    color: var(--brown);
+    font-weight: 700;
+    margin-bottom: 16px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #F0E0C8;
+  }
+
+  .about-stat {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid #F8EEE0;
+  }
+
+  .about-stat:last-child { border-bottom: none; }
+
+  .stat-icon { font-size: 1.4rem; }
+
+  .stat-text { font-size: 0.85rem; color: var(--text-mid); line-height: 1.4; }
+  .stat-text strong { color: var(--brown); display: block; font-size: 0.9rem; }
+
+  /* ── SERVICES ── */
+  .services {
+    background: white;
+    text-align: center;
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .service-card {
+    background: var(--cream);
+    border-radius: 8px;
+    padding: 28px 22px;
+    text-align: left;
+    border: 1px solid #EDD9B8;
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .service-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0;
+    width: 0; height: 3px;
+    background: linear-gradient(90deg, var(--saffron), var(--gold));
+    transition: width 0.4s;
+  }
+
+  .service-card:hover::after { width: 100%; }
+  .service-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 40px rgba(92,46,0,0.12);
+  }
+
+  .service-icon { font-size: 2rem; margin-bottom: 12px; display: block; }
+
+  .service-name-ta {
+    font-family: 'Noto Serif Tamil', serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--brown);
+    margin-bottom: 4px;
+  }
+
+  .service-name-en {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.85rem;
+    color: var(--text-light);
+    font-style: italic;
+  }
+
+  /* ── HOMAM SECTION ── */
+  .homam-section {
+    background: linear-gradient(135deg, #3D1A00 0%, #5C2E00 100%);
+    text-align: center;
+    padding: 70px 20px;
+  }
+
+  .homam-section .section-title { color: var(--cream); }
+  .homam-section .section-title-en { color: var(--gold-light); }
+  .homam-section .section-label { color: var(--gold-light); }
+  .homam-section .title-bar.center {
+    background: linear-gradient(90deg, var(--gold), var(--gold-light));
+  }
+
+  .homam-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+
+  .homam-card {
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(212,160,23,0.3);
+    border-radius: 8px;
+    padding: 22px 16px;
+    transition: all 0.3s;
+  }
+
+  .homam-card:hover {
+    background: rgba(255,255,255,0.13);
+    border-color: var(--gold);
+    transform: translateY(-3px);
+  }
+
+  .homam-card .icon { font-size: 1.8rem; margin-bottom: 10px; display: block; }
+
+  .homam-name-ta {
+    font-family: 'Noto Serif Tamil', serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--cream);
+    margin-bottom: 3px;
+  }
+
+  .homam-name-en {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.78rem;
+    color: var(--gold-light);
+    font-style: italic;
+  }
+
+  /* ── CONTACT ── */
+  .contact {
+    background: var(--cream);
+    text-align: center;
+  }
+
+  .contact-inner {
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .contact-cards {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+  }
+
+  .contact-card {
+    background: white;
+    border-radius: 8px;
+    padding: 28px 36px;
+    box-shadow: 0 4px 20px rgba(92,46,0,0.08);
+    flex: 1;
+    min-width: 200px;
+    border-top: 3px solid var(--saffron);
+    transition: transform 0.3s;
+  }
+
+  .contact-card:hover { transform: translateY(-4px); }
+
+  .contact-card-icon { font-size: 2rem; margin-bottom: 10px; }
+
+  .contact-card-label {
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--text-light);
+    margin-bottom: 6px;
+  }
+
+  .contact-card-value {
+    font-size: 1rem;
+    color: var(--brown);
+    font-weight: 600;
+    text-decoration: none;
+    display: block;
+  }
+
+  .contact-card-value:hover { color: var(--saffron); }
+
+  .whatsapp-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #25D366;
+    color: white;
+    padding: 14px 32px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.3s;
+    box-shadow: 0 4px 20px rgba(37,211,102,0.3);
+  }
+
+  .whatsapp-btn:hover {
+    background: #1DAE57;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(37,211,102,0.4);
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--text-dark);
+    color: #B8956A;
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 0.82rem;
+    line-height: 2;
+  }
+
+  footer .footer-logo {
+    font-family: 'Noto Serif Tamil', serif;
+    font-size: 1rem;
+    color: var(--gold-light);
+    margin-bottom: 8px;
+  }
+
+  /* ── SCROLL REVEAL ── */
+  .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 700px) {
+    .about-inner { grid-template-columns: 1fr; gap: 30px; }
+    nav { padding: 12px 20px; }
+    .nav-links { gap: 14px; }
+    .nav-links a { font-size: 0.75rem; }
+    .hero { padding: 50px 16px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="border-pattern"></div>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="nav-logo">🕉 வினோத் குருக்கள்</div>
+  <ul class="nav-links">
+    <li><a href="#about">எங்களைப் பற்றி</a></li>
+    <li><a href="#services">சேவைகள்</a></li>
+    <li><a href="#homam">ஹோமம்</a></li>
+    <li><a href="#contact">தொடர்பு</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-om">ॐ</div>
+  <div class="hero-divider">
+    <span></span>
+    <span class="dot">✦</span>
+    <span></span>
+  </div>
+  <h1>வினோத் குருக்கள்<br>பூஜை சர்விஸ்</h1>
+  <h2>Vinoth Gurukal Puja Service</h2>
+  <p class="hero-sub">
+    ஹோமம், பூஜை, கிரகப்பிரவேசம் மற்றும் அனைத்து மங்கள நிகழ்வுகளுக்கும் தொழில்முறை வேத சடங்குகள்<br>
+    <em>Professional Vedic rituals for all auspicious occasions</em>
+  </p>
+  <div class="hero-btns">
+    <a href="#contact" class="btn-primary">📞 இப்போதே தொடர்பு கொள்ளுங்கள்</a>
+    <a href="#services" class="btn-outline">சேவைகள் காண்க</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-inner">
+    <div class="about-text reveal">
+      <span class="section-label">About Us • எங்களைப் பற்றி</span>
+      <h2 class="section-title">பாரம்பரிய வழியில்<br>தெய்வீக சேவை</h2>
+      <p class="section-title-en">Divine Service in the Traditional Way</p>
+      <div class="title-bar"></div>
+      <p>
+        வினோத் குருக்கள் பூஜை சர்விஸ், வேத மரபுகளின்படி அனைத்து பூஜைகளையும், ஹோமங்களையும் சிறப்பாக நடத்தி வருகிறது.
+      </p>
+      <p>
+        கிரகப்பிரவேசம் முதல் கோவில் கும்பாபிஷேகம் வரை — அனைத்து மங்கள நிகழ்வுகளிலும் தெய்வீக ஆசீர்வாதம் பெற உதவுகிறோம்.
+      </p>
+      <p>
+        <em>From griha pravesham to temple kumbabishekam — we bring divine blessings to every auspicious occasion.</em>
+      </p>
+    </div>
+    <div class="about-card reveal">
+      <div class="about-card-title">✨ நம்முடைய சிறப்புகள்</div>
+      <div class="about-stat">
+        <span class="stat-icon">🙏</span>
+        <div class="stat-text">
+          <strong>வேத பாரம்பரியம்</strong>
+          Authentic Vedic Traditions
+        </div>
+      </div>
+      <div class="about-stat">
+        <span class="stat-icon">📍</span>
+        <div class="stat-text">
+          <strong>உங்கள் இல்லத்தில் சேவை</strong>
+          Service at Your Location
+        </div>
+      </div>
+      <div class="about-stat">
+        <span class="stat-icon">⏰</span>
+        <div class="stat-text">
+          <strong>முன்பதிவு அவசியம்</strong>
+          Advance Booking Required
+        </div>
+      </div>
+      <div class="about-stat">
+        <span class="stat-icon">🌟</span>
+        <div class="stat-text">
+          <strong>அனைத்து சடங்குகளும்</strong>
+          All Rituals & Ceremonies
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <span class="section-label">Our Services • சேவைகள்</span>
+  <h2 class="section-title">பூஜை & சடங்கு சேவைகள்</h2>
+  <p class="section-title-en">Puja & Ritual Services</p>
+  <div class="title-bar center"></div>
+
+  <div class="services-grid reveal">
+    <div class="service-card">
+      <span class="service-icon">🏠</span>
+      <div class="service-name-ta">பூமி பூஜை</div>
+      <div class="service-name-en">Bhoomi Puja (Ground Breaking)</div>
+    </div>
+    <div class="service-card">
+      <span class="service-icon">🚪</span>
+      <div class="service-name-ta">கிரகப்பிரவேசம்</div>
+      <div class="service-name-en">Griha Pravesham (Housewarming)</div>
+    </div>
+    <div class="service-card">
+      <span class="service-icon">💛</span>
+      <div class="service-name-ta">மஞ்சள் நீராட்டு</div>
+      <div class="service-name-en">Manjal Neerattu (Turmeric Ceremony)</div>
+    </div>
+    <div class="service-card">
+      <span class="service-icon">👶</span>
+      <div class="service-name-ta">குழந்தைக்கு பெயர் வைத்தல்</div>
+      <div class="service-name-en">Namakaranam (Naming Ceremony)</div>
+    </div>
+    <div class="service-card">
+      <span class="service-icon">💍</span>
+      <div class="service-name-ta">பந்தக்கால் முகூர்த்தம் & திருமணம்</div>
+      <div class="service-name-en">Engagement & Wedding Ceremony</div>
+    </div>
+    <div class="service-card">
+      <span class="service-icon">🛕</span>
+      <div class="service-name-ta">கும்பாபிஷேகம்</div>
+      <div class="service-name-en">Kumbhabhishekam (Temple Consecration)</div>
+    </div>
+    <div class="service-card">
+      <span class="service-icon">🌸</span>
+      <div class="service-name-ta">கோவில் திருக்கல்யாணம்</div>
+      <div class="service-name-en">Temple Thirukalyanam</div>
+    </div>
+    <div class="service-card">
+      <span class="service-icon">📿</span>
+      <div class="service-name-ta">சத்ய நாராயண பூஜை</div>
+      <div class="service-name-en">Satya Narayan Puja</div>
+    </div>
+  </div>
+</section>
+
+<!-- HOMAM -->
+<section class="homam-section" id="homam">
+  <span class="section-label">Sacred Fire Rituals • ஹோம சேவைகள்</span>
+  <h2 class="section-title">ஹோம சேவைகள்</h2>
+  <p class="section-title-en">Homam Services</p>
+  <div class="title-bar center"></div>
+
+  <div class="homam-grid reveal">
+    <div class="homam-card">
+      <span class="icon">🐘</span>
+      <div class="homam-name-ta">கணபதி ஹோமம்</div>
+      <div class="homam-name-en">Ganapathi Homam</div>
+    </div>
+    <div class="homam-card">
+      <span class="icon">🌺</span>
+      <div class="homam-name-ta">லட்சுமி ஹோமம்</div>
+      <div class="homam-name-en">Lakshmi Homam</div>
+    </div>
+    <div class="homam-card">
+      <span class="icon">🪐</span>
+      <div class="homam-name-ta">நவகிரக ஹோமம்</div>
+      <div class="homam-name-en">Navagraha Homam</div>
+    </div>
+    <div class="homam-card">
+      <span class="icon">⚕️</span>
+      <div class="homam-name-ta">தன்வந்திரி ஹோமம்</div>
+      <div class="homam-name-en">Dhanvantari Homam</div>
+    </div>
+    <div class="homam-card">
+      <span class="icon">🔱</span>
+      <div class="homam-name-ta">சுதர்சன ஹோமம்</div>
+      <div class="homam-name-en">Sudarshana Homam</div>
+    </div>
+    <div class="homam-card">
+      <span class="icon">🛡️</span>
+      <div class="homam-name-ta">சத்ரு சம்ஹார ஹோமம்</div>
+      <div class="homam-name-en">Shatru Samhara Homam</div>
+    </div>
+    <div class="homam-card">
+      <span class="icon">🌞</span>
+      <div class="homam-name-ta">ஆயுஷ் ஹோமம்</div>
+      <div class="homam-name-en">Ayush Homam</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="contact-inner">
+    <span class="section-label">Get in Touch • தொடர்பு கொள்ளுங்கள்</span>
+    <h2 class="section-title">தொடர்பு கொள்ளுங்கள்</h2>
+    <p class="section-title-en">Contact Us for Bookings</p>
+    <div class="title-bar center"></div>
+
+    <div class="contact-cards reveal">
+      <div class="contact-card">
+        <div class="contact-card-icon">📞</div>
+        <div class="contact-card-label">Phone</div>
+        <a href="tel:9751011154" class="contact-card-value">97510 11154</a>
+      </div>
+      <div class="contact-card">
+        <div class="contact-card-icon">✉️</div>
+        <div class="contact-card-label">Email</div>
+        <a href="mailto:svinoth70@gmail.com" class="contact-card-value">svinoth70@gmail.com</a>
+      </div>
+    </div>
+
+    <a href="https://wa.me/919751011154" class="whatsapp-btn" target="_blank">
+      💬 WhatsApp-ல் தொடர்பு கொள்ளுங்கள்
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">🕉 வினோத் குருக்கள் பூஜை சர்விஸ்</div>
+  <div>Vinoth Gurukal Puja Service</div>
+  <div>📞 97510 11154 &nbsp;|&nbsp; ✉️ svinoth70@gmail.com</div>
+  <div style="margin-top:10px; color:#6B5040; font-size:0.75rem;">
+    © 2025 Vinoth Gurukal Puja Service. All Rights Reserved.
+  </div>
+</footer>
+
+<div class="border-pattern"></div>
+
+<script>
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.1 });
+  reveals.forEach(r => observer.observe(r));
+</script>
+</body>
+</html>
